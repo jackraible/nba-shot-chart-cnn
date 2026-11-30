@@ -2,7 +2,7 @@
 
 A shot chart shows where a player shoots. An archetype describes how he plays. This project tests whether a convolutional neural network (CNN) can tell a player's archetype from his shot chart alone.
 
-**Project write-up:** [jackraible.com](https://jackraible.com) <!-- replace with the link to the project page -->
+**Project write-up:** [Can a CNN Read a Shot Chart?](https://jackraible.com/can-a-cnn-read-a-shot-chart/)
 
 ## Results
 
